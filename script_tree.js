@@ -65,8 +65,18 @@ function animate() {
         flake.update();
         flake.draw();
     }
+
+    const treeH = 358;
+    const treeW = 192;
+    const treeGrou = height;
+    
+    drawTree(snowflake, width * 0.28, treeGrou, treeH, treeW);
+    drawTree(snowflake, width * 0.72, treeGrou, treeH, treeW);
+
     requestAnimationFrame(animate);
 }
 
 init();
 animate();
+
+
